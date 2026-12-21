@@ -1,8 +1,8 @@
 class Padrig < Formula
   desc "Deterministic virtual gamepad test lab for macOS and Linux"
   homepage "https://github.com/xtr-hub/padrig"
-  url "https://github.com/xtr-hub/padrig/releases/download/v0.1.0/padrig-0.1.0-source.tar.gz"
-  sha256 "283909d5348c8a1f30c3acf1217f36a6eb24e177ba1ce5833e8d53db92ab5e61"
+  url "https://github.com/xtr-hub/padrig/releases/download/v0.2.0/padrig-0.2.0-source.tar.gz"
+  sha256 "dec0c8e3a2032fe3457a3c83e70fb59668e871861d977b00df0d311f4390b686"
   license "MIT"
   head "https://github.com/xtr-hub/padrig.git", branch: "main"
 
@@ -12,7 +12,7 @@ class Padrig < Formula
   end
 
   test do
-    assert_match "padrig 0.1.0", shell_output("#{bin}/padrig version")
+    assert_match "padrig 0.2.0", shell_output("#{bin}/padrig version")
     (testpath/"smoke.jsonl").write <<~JSONL
       {"t":0,"op":"connect","index":0}
       {"t":0.1,"op":"press","button":"A"}
